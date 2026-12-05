@@ -57,7 +57,7 @@ def duvida_publicada(cod, nome, texto, url_mural, url_apagar, url_cancelar):
         url_cancelar=url_cancelar, rotulo_cancelar="Não quero mais receber e-mails")
 
 def duvida_respondida(cod, nome, texto, resposta, url_mural, url_cancelar):
-    m = _montar(f"Sua dúvida em {nome} recebeu uma resposta · meajudaifcte", "Respondaram a sua dúvida",
+    m = _montar(f"Sua dúvida em {nome} recebeu uma resposta · meajudaifcte", "Responderam a sua dúvida",
         [f"Alguém respondeu à sua dúvida de {cod} — {nome}."],
         citacao=resposta, rotulo="Resposta", botao=("Ver a conversa no mural", url_mural),
         motivo=f"Sua dúvida: “{texto[:140]}{'…' if len(texto) > 140 else ''}”\nVocê recebe este e-mail porque informou este endereço ao publicar a dúvida.",
